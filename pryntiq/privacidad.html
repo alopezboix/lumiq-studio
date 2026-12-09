@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pryntiq – Política de privacidad</title>
+<style>
+  :root { --fg: #14191e; --muted: #4a5560; --bg: #f6f8fa; --card: #ffffff; --accent: #00687a; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg: #e6edf3; --muted: #9aa7b2; --bg: #0c0f12; --card: #14191e; --accent: #00e5ff; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  article { background: var(--card); border-radius: 12px; padding: 24px 24px 32px; }
+  h1 { font-size: 1.8rem; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 28px 0 8px; }
+  p, li { color: var(--fg); }
+  .meta { color: var(--muted); margin: 0 0 16px; }
+  a { color: var(--accent); }
+  ul { padding-left: 1.2rem; }
+</style>
+</head>
+<body>
+<main>
+<article>
+<h1>Política de privacidad de Pryntiq</h1>
+<p class="meta">Aplicación: Pryntiq – Impresión térmica (<code>com.pryntiq.app</code>) · Última actualización: 9 de diciembre de 2026</p>
+
+<p>Esta política explica qué datos trata la aplicación Pryntiq para Android y cómo lo hace. Resumen: <strong>Pryntiq no
+recoge datos personales, no tiene servidores propios, no muestra anuncios, no usa analítica y no comparte datos con
+terceros.</strong> Todo lo que guarda se queda en tu dispositivo.</p>
+
+<h2>1. Responsable</h2>
+<p>Alejandro López Boix (Lumiq Studio) (en adelante, «el desarrollador»). Contacto: <a href="mailto:alopezboix@gmail.com">alopezboix@gmail.com</a>.</p>
+
+<h2>2. Datos que se guardan en tu dispositivo</h2>
+<p>Para funcionar, Pryntiq guarda en el almacenamiento privado de la aplicación, al que no acceden otras apps:</p>
+<ul>
+  <li>Las impresoras que configuras: nombre, tipo de conexión, dirección Bluetooth o IP y ajustes de impresión.</li>
+  <li>La cola y el historial de trabajos de impresión, y una copia temporal de los documentos pendientes. El historial
+    se borra automáticamente pasado el plazo configurado (30 días por defecto).</li>
+  <li>Un registro técnico (tipo y tamaño de los trabajos, tiempos, impresora y códigos de error) e informes de cierres
+    inesperados (fecha, traza del error, versión de la app, modelo del dispositivo y versión de Android). El registro
+    nunca incluye el contenido de los documentos.</li>
+  <li>Tus preferencias, la lista de apps y webs a las que permites o bloqueas imprimir y, si activas la API local, su
+    token de acceso, cifrado con una clave del almacén seguro de Android.</li>
+</ul>
+<p>Estos datos no se envían al desarrollador ni a nadie más. La copia de seguridad en la nube de Android está
+desactivada para esta aplicación, de modo que tampoco salen del dispositivo por esa vía.</p>
+
+<h2>3. Cuándo salen datos del dispositivo</h2>
+<p>Solo en estos casos, y siempre por una acción tuya o de una app o web que tú has autorizado:</p>
+<ul>
+  <li><strong>Al imprimir:</strong> el documento se envía a la impresora que has elegido, por Bluetooth o por tu red
+    local.</li>
+  <li><strong>Al descargar un documento para imprimirlo:</strong> si una app o web autorizada pide imprimir un documento
+    publicado en una dirección web, Pryntiq lo descarga de esa dirección. Solo se envía la petición de descarga, sin
+    cookies ni credenciales del dispositivo.</li>
+  <li><strong>Al exportar el registro técnico:</strong> si pulsas «Exportar registro» en Diagnóstico, se abre el menú de
+    compartir de Android y eres tú quien elige a quién enviarlo.</li>
+</ul>
+<p>La API local opcional solo es accesible desde el propio dispositivo (dirección 127.0.0.1), está apagada por defecto y
+exige un token.</p>
+
+<h2>4. Permisos</h2>
+<ul>
+  <li><strong>Bluetooth</strong> (dispositivos cercanos): buscar y conectar con impresoras Bluetooth. En Android 12 o
+    posterior se declara que no se usa para obtener la ubicación.</li>
+  <li><strong>Ubicación</strong> (solo Android 11 o anterior): Android la exige para buscar dispositivos Bluetooth. Pryntiq
+    no obtiene ni guarda tu ubicación.</li>
+  <li><strong>Red e Internet:</strong> conectar con impresoras de red y descargar documentos como se describe arriba.</li>
+  <li><strong>Notificaciones y servicio en primer plano:</strong> mostrar que se está imprimiendo o que la API local está
+    activa.</li>
+</ul>
+
+<h2>5. Contenido de los documentos</h2>
+<p>Los documentos que imprimes pueden contener datos personales de terceros (por ejemplo, de tus clientes). Pryntiq solo
+los transmite a la impresora que eliges y los borra con el historial. El tratamiento de esos datos corresponde a quien
+los incluye en el documento y al programa que lo genera.</p>
+
+<h2>6. Conservación y eliminación</h2>
+<p>Puedes borrar el historial desde la aplicación. Todos los datos se eliminan al borrar los datos de la app en los
+ajustes de Android o al desinstalarla. Como el desarrollador no recibe ningún dato, no conserva copia alguna.</p>
+
+<h2>7. Menores</h2>
+<p>Pryntiq es una herramienta profesional dirigida a mayores de 16 años y no está pensada para menores.</p>
+
+<h2>8. Tus derechos</h2>
+<p>Como el desarrollador no recoge ni conserva datos personales tuyos, no tiene datos que mostrarte, corregir o borrar.
+Si tienes cualquier duda sobre privacidad, escribe a <a href="mailto:alopezboix@gmail.com">alopezboix@gmail.com</a>.
+También puedes presentar una reclamación ante la autoridad de protección de datos de tu país (en España, la Agencia
+Española de Protección de Datos, <a href="https://www.aepd.es">www.aepd.es</a>).</p>
+
+<h2>9. Cambios en esta política</h2>
+<p>Si una versión futura cambia la forma de tratar los datos, se actualizará esta página y la fecha de arriba antes de
+publicar esa versión, y la aplicación te pedirá que aceptes de nuevo sus condiciones.</p>
+</article>
+</main>
+</body>
+</html>
