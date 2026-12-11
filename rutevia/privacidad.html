@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rutevia – Política de privacidad</title>
+<style>
+  :root { --fg: #14191e; --muted: #4a5560; --bg: #f6f8fa; --card: #ffffff; --accent: #00687a; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg: #e6edf3; --muted: #9aa7b2; --bg: #0c0f12; --card: #14191e; --accent: #00e5ff; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  article { background: var(--card); border-radius: 12px; padding: 24px 24px 32px; }
+  h1 { font-size: 1.8rem; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 28px 0 8px; }
+  p, li { color: var(--fg); }
+  .meta { color: var(--muted); margin: 0 0 16px; }
+  a { color: var(--accent); }
+  ul { padding-left: 1.2rem; }
+</style>
+</head>
+<body>
+<main>
+<article>
+<h1>Política de privacidad de Rutevia</h1>
+<p class="meta">Aplicación: Rutevia – Rutas GPS sin conexión (<code>com.rutevia.app</code>) · Última actualización: 11 de diciembre de 2026</p>
+
+<p>Esta política explica qué datos trata la aplicación Rutevia para Android y cómo lo hace. Resumen: <strong>Rutevia no
+tiene cuentas ni servidores propios, no muestra anuncios, no usa analítica y no envía tu ubicación ni tus recorridos a
+nadie.</strong> Tus rutas y actividades se quedan en tu dispositivo, salvo que tú decidas exportarlas o compartirlas.</p>
+
+<h2>1. Responsable</h2>
+<p>Alejandro López Boix (Lumiq Studio) (en adelante, «el desarrollador»). Contacto: <a href="mailto:alopezboix@gmail.com">alopezboix@gmail.com</a>.</p>
+
+<h2>2. Ubicación</h2>
+<p>Rutevia usa la ubicación precisa del GPS para mostrar tu posición en el mapa, guiarte por una ruta y grabar tus
+actividades. La usa:</p>
+<ul>
+  <li>Con la aplicación abierta, en la pantalla que espera la señal antes de empezar.</li>
+  <li>Mientras grabas o navegas una actividad, también con la pantalla apagada. En ese caso Android muestra una
+    notificación permanente mientras dura la grabación, y la ubicación deja de usarse al terminarla o pausarla.</li>
+</ul>
+<p>Rutevia no pide la ubicación «en segundo plano» (cuando no estás grabando) y nunca envía tu ubicación ni tus
+recorridos al desarrollador ni a terceros.</p>
+
+<h2>3. Datos que se guardan en tu dispositivo</h2>
+<p>En el almacenamiento privado de la aplicación, al que no acceden otras apps:</p>
+<ul>
+  <li>Las rutas que importas (ficheros GPX), con sus puntos de interés.</li>
+  <li>Tus actividades grabadas: recorrido, horas, distancia, desnivel, velocidad y la modalidad elegida.</li>
+  <li>Tus preferencias (unidades, tema, voz, vibración…).</li>
+  <li>El mapa de alrededor de cada ruta, guardado para usarla sin conexión.</li>
+</ul>
+<p>Si tienes activada la copia de seguridad de Android en tu cuenta de Google, el sistema puede incluir estos datos (sin
+el mapa guardado) en esa copia, que gestiona Google en tu cuenta y no recibe el desarrollador.</p>
+
+<h2>4. Cuándo salen datos del dispositivo</h2>
+<ul>
+  <li><strong>Al ver el mapa:</strong> la app descarga las teselas del mapa de OpenFreeMap (<code>tiles.openfreemap.org</code>)
+    y las del relieve de Amazon Web Services (<code>s3.amazonaws.com</code>, conjunto público «Terrain Tiles»). Como en
+    cualquier web, esos servidores reciben la dirección IP de tu conexión y las coordenadas de las teselas que se
+    piden, que corresponden a la zona del mapa que se muestra. No se envía tu posición GPS, tus recorridos ni ningún
+    identificador. Con el mapa guardado sin conexión, no se descarga nada.</li>
+  <li><strong>Al exportar o compartir:</strong> si guardas o compartes una ruta o una actividad (GPX o TCX), o una copia
+    de seguridad, se abre el selector de Android y eres tú quien elige dónde guardarla (por ejemplo, Google Drive) o a
+    quién enviarla. Rutevia no se conecta a esos servicios: lo hace la app que eliges.</li>
+</ul>
+
+<h2>5. Permisos</h2>
+<ul>
+  <li><strong>Ubicación precisa:</strong> posición en el mapa, navegación y grabación (ver apartado 2).</li>
+  <li><strong>Servicio en primer plano de ubicación y notificaciones:</strong> seguir grabando con la pantalla apagada y
+    mostrar que hay una grabación en marcha.</li>
+  <li><strong>Internet y estado de la red:</strong> descargar el mapa y saber si hay conexión.</li>
+  <li><strong>Vibración y mantener activo el dispositivo:</strong> avisos de giro y desvío, y que la grabación no se
+    interrumpa con la pantalla apagada.</li>
+</ul>
+
+<h2>6. Conservación y eliminación</h2>
+<p>Puedes borrar rutas y actividades desde la aplicación. Todos los datos se eliminan al borrar los datos de la app en
+los ajustes de Android o al desinstalarla. Como el desarrollador no recibe ningún dato, no conserva copia alguna.</p>
+
+<h2>7. Menores</h2>
+<p>Rutevia no está dirigida a menores de 13 años.</p>
+
+<h2>8. Tus derechos</h2>
+<p>Como el desarrollador no recoge ni conserva datos personales tuyos, no tiene datos que mostrarte, corregir o borrar.
+Si tienes cualquier duda sobre privacidad, escribe a <a href="mailto:alopezboix@gmail.com">alopezboix@gmail.com</a>.
+También puedes presentar una reclamación ante la autoridad de protección de datos de tu país (en España, la Agencia
+Española de Protección de Datos, <a href="https://www.aepd.es">www.aepd.es</a>).</p>
+
+<h2>9. Cambios en esta política</h2>
+<p>Si una versión futura cambia la forma de tratar los datos, se actualizará esta página y la fecha de arriba antes de
+publicar esa versión.</p>
+</article>
+</main>
+</body>
+</html>
